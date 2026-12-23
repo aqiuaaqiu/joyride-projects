@@ -1,0 +1,3 @@
+Joyride Projects is an independent experimental fork of fundotinc/joyride. It adds a local timer, project rules, optional Markdown instructions and a confirmation screen. It is not affiliated with or endorsed by OpenAI or the original maintainers.
+
+Online control requires authorized access to the external service. Android Accessibility allows the app to read and control the active window. Sessions share screen content, confirmed instructions and, in voice mode, microphone audio. Review instructions, stay present and stop sharing to end control.

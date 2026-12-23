@@ -1,0 +1,12 @@
+<resources>
+    <string name="timer_title">Session length</string>
+    <string name="timer_label">Limit · %1$d min</string>
+    <string name="timer_action">Set session length, currently %1$d minutes</string>
+    <string name="timer_help">Enter 1–1440 minutes. The timer starts when sharing begins and stops sharing and control when it runs out.</string>
+    <string name="timer_unit">minutes</string>
+    <string name="timer_invalid">Enter a whole number from 1 to 1440.</string>
+    <string name="timer_save">Save</string>
+    <string name="timer_stop">Tap to stop sharing and control</string>
+    <string name="timer_done">Session timer ended</string>
+    <string name="timer_remaining">Time left · %1$s</string>
+</resources>

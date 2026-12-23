@@ -1,0 +1,17 @@
+<resources>
+    <string name="timer_title">会话时长</string>
+    <string name="timer_label">时长 · %1$d 分钟</string>
+    <string name="timer_action">设置会话时长，当前为 %1$d 分钟</string>
+    <string name="timer_help">可输入 1 至 1440 分钟。开始共享时计时，到时自动结束共享和控制。</string>
+    <string name="timer_unit">分钟</string>
+    <string name="timer_invalid">请输入 1 至 1440 之间的整数</string>
+    <string name="timer_save">保存</string>
+    <string name="timer_stop">点按即可停止共享和控制</string>
+    <string name="timer_done">会话时间已到</string>
+    <string name="timer_remaining">剩余 %1$s</string>
+    <string name="controls_name">Joyride 项目版 控制</string>
+    <string name="session_active">Joyride 项目版 正在运行</string>
+    <string name="widget_name">启动 Joyride 项目版</string>
+    <string name="access">会话期间，Joyride 项目版 会读取当前窗口，并按指令点按、滑动和输入。屏幕共享需单独授权。返回应用点按 Stop 即可结束控制。</string>
+    <string name="sharing_notice">会话期间，Joyride 项目版 会将麦克风声音和屏幕内容共享给 ChatGPT。</string>
+</resources>
